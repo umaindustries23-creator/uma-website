@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UMA INDUSTRIES | Fly Ash Bricks | Paver Blocks | Precast Walls</title>
+  <meta name="description" content="UMA INDUSTRIES is a trusted manufacturer of Fly Ash Bricks, Paver Blocks, and Precast Walls in Gandhinagar, Gujarat. Your Partner in Quality Construction." />
+  <meta name="keywords" content="Fly Ash Bricks, Paver Blocks, Precast Wall, UMA Industries, Gandhinagar, Gujarat, Construction Material" />
+  <meta name="theme-color" content="#f59e0b" />
+  <style>
+    :root{
+      --primary:#f59e0b; --dark:#111827; --dark2:#1f2937; --light:#f9fafb; --text:#374151;
+      --white:#ffffff; --muted:#6b7280; --border:#e5e7eb; --success:#25D366;
+      --shadow:0 10px 30px rgba(0,0,0,.08); --radius:18px; --max:1200px;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;scroll-behavior:smooth}
+    body{background:#fff;color:var(--text);line-height:1.6}
+    img{max-width:100%;display:block} a{text-decoration:none}
+    .container{width:92%;max-width:var(--max);margin:auto} .section{padding:80px 0}
+    .section-title{text-align:center;margin-bottom:14px;font-size:36px;color:var(--dark);font-weight:800;letter-spacing:.3px}
+    .section-subtitle{text-align:center;max-width:760px;margin:0 auto 40px;color:var(--muted);font-size:17px}
+    .topbar{background:var(--dark);color:#fff;font-size:14px;padding:8px 0}
+    .topbar-wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .topbar-left,.topbar-right{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+    .topbar a{color:#fff}
+    header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(229,231,235,.8)}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px;min-width:0}
+    .brand img{width:62px;height:62px;object-fit:contain;border-radius:12px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.08);padding:4px}
+    .brand-text{min-width:0}
+    .brand-text h1{font-size:24px;line-height:1.1;color:var(--dark);white-space:nowrap}
+    .brand-text p{font-size:11px;color:var(--primary);font-weight:700;letter-spacing:.8px;margin-top:4px;text-transform:uppercase}
+    .nav ul{list-style:none;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+    .nav ul li a{color:var(--dark2);font-weight:700;font-size:15px;transition:.2s}
+    .nav ul li a:hover{color:var(--primary)}
+    .nav-cta{background:var(--primary);color:#000 !important;padding:10px 16px;border-radius:999px;box-shadow:var(--shadow)}
+    .hero{position:relative;background:linear-gradient(rgba(17,24,39,.72), rgba(17,24,39,.72)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;color:#fff;overflow:hidden}
+    .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(to top, rgba(255,255,255,1), rgba(255,255,255,0))}
+    .hero-wrap{position:relative;z-index:2;min-height:88vh;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:50px 0 90px}
+    .hero-badge{display:inline-block;background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.35);color:#fcd34d;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:16px;letter-spacing:.5px;text-transform:uppercase}
+    .hero h2{font-size:54px;line-height:1.08;margin-bottom:16px;font-weight:900}
+    .hero .tagline{font-size:20px;color:#fde68a;font-weight:800;margin-bottom:12px;letter-spacing:.4px}
+    .hero p{font-size:18px;color:#e5e7eb;max-width:720px;margin-bottom:24px}
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:800;transition:.25s;border:2px solid transparent}
+    .btn-primary{background:var(--primary);color:#000;box-shadow:var(--shadow)}
+    .btn-primary:hover{transform:translateY(-2px)}
+    .btn-outline{background:transparent;border-color:#fff;color:#fff}
+    .btn-outline:hover{background:#fff;color:var(--dark)}
+    .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+    .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px;text-align:center;backdrop-filter:blur(6px)}
+    .stat h3{font-size:28px;color:#fff;margin-bottom:4px}
+    .stat p{margin:0;font-size:13px;color:#d1d5db}
+    .hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(10px);border-radius:24px;padding:22px;box-shadow:var(--shadow)}
+    .hero-card img{width:90px;height:90px;object-fit:contain;background:#fff;border-radius:16px;padding:6px;margin-bottom:14px}
+    .hero-card h3{font-size:26px;margin-bottom:6px}
+    .hero-card small{display:block;color:#fde68a;margin-bottom:14px;font-weight:700;letter-spacing:.4px}
+    .hero-card ul{list-style:none;display:grid;gap:10px}
+    .hero-card li{background:rgba(255,255,255,.08);padding:12px 14px;border-radius:14px;font-size:15px;color:#f3f4f6}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .about-card{background:var(--light);border:1px solid var(--border);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+    .about-card h3{color:var(--dark);font-size:28px;margin-bottom:12px}
+    .about-card p{font-size:17px;margin-bottom:12px}
+    .about-points{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .point{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+    .point h4{color:var(--dark);margin-bottom:6px;font-size:18px}
+    .point p{color:var(--muted);font-size:14px}
+    .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:10px}
+    .product-card{background:#fff;border:1px solid var(--border);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:.25s}
+    .product-card:hover{transform:translateY(-6px)}
+    .product-top{padding:22px;background:linear-gradient(135deg,#fff7ed,#ffffff);border-bottom:1px solid var(--border)}
+    .product-top h3{color:var(--dark);font-size:24px;margin-bottom:8px}
+    .product-top p{color:var(--muted);font-size:15px}
+    .product-body{padding:22px}
+    .product-body ul{list-style:none;display:grid;gap:10px}
+    .product-body li{padding-left:22px;position:relative;font-size:15px}
+    .product-body li::before{content:"✓";position:absolute;left:0;top:0;color:var(--primary);font-weight:900}
+    .why-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .why-card{background:var(--light);border:1px solid var(--border);border-radius:20px;padding:24px;box-shadow:var(--shadow);text-align:center}
+    .why-card h3{font-size:20px;color:var(--dark);margin-bottom:8px}
+    .why-card p{color:var(--muted);font-size:15px}
+    .apps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .app{background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px;text-align:center;box-shadow:var(--shadow);font-weight:700;color:var(--dark2)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .gallery-item{background:linear-gradient(135deg,#fff7ed,#f9fafb);border:1px dashed #f59e0b;border-radius:20px;padding:34px 18px;text-align:center;min-height:180px;display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:var(--shadow)}
+    .gallery-item h4{color:var(--dark);font-size:20px;margin-bottom:6px}
+    .gallery-item p{color:var(--muted);font-size:14px}
+    .cta-band{background:linear-gradient(135deg,var(--primary),#fbbf24);padding:28px;border-radius:26px;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:var(--shadow);flex-wrap:wrap}
+    .cta-band h3{font-size:30px;color:#111827;margin-bottom:6px}
+    .cta-band p{color:#3f3f46;font-weight:600}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+    .contact-card{background:#fff;border:1px solid var(--border);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+    .contact-card h3{font-size:28px;color:var(--dark);margin-bottom:14px}
+    .contact-list{display:grid;gap:14px}
+    .contact-item{background:var(--light);border:1px solid var(--border);border-radius:16px;padding:16px}
+    .contact-item strong{display:block;color:var(--dark);margin-bottom:4px}
+    form{display:grid;gap:14px}
+    input, textarea, select{width:100%;padding:14px 16px;border:1px solid #d1d5db;border-radius:14px;outline:none;font-size:15px}
+    input:focus, textarea:focus, select:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(245,158,11,.12)}
+    textarea{min-height:130px;resize:vertical}
+    .map-box{margin-top:24px;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border);background:#fff}
+    .map-box iframe{width:100%;height:360px;border:0}
+    footer{background:var(--dark);color:#fff;padding:40px 0 22px;margin-top:30px}
+    .footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:24px;margin-bottom:24px}
+    .footer-brand{display:flex;gap:14px;align-items:flex-start}
+    .footer-brand img{width:70px;height:70px;object-fit:contain;background:#fff;border-radius:14px;padding:5px}
+    .footer-brand h3{font-size:24px;margin-bottom:6px}
+    .footer-brand p{color:#d1d5db;font-size:14px}
+    .footer-col h4{margin-bottom:12px;color:#fcd34d;font-size:18px}
+    .footer-col ul{list-style:none;display:grid;gap:8px}
+    .footer-col ul li,.footer-col ul li a{color:#d1d5db;font-size:14px}
+    .copyright{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;text-align:center;color:#9ca3af;font-size:14px}
+    .float-btn{position:fixed;right:18px;width:auto;min-width:54px;padding:14px 18px;border-radius:999px;color:#fff;font-weight:800;z-index:999;box-shadow:var(--shadow);font-size:14px}
+    .whatsapp{bottom:84px;background:var(--success)}
+    .call{bottom:20px;background:var(--primary);color:#000}
+    @media (max-width: 1100px){
+      .hero-wrap,.about-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}
+      .products-grid,.why-wrap{grid-template-columns:repeat(2,1fr)}
+      .apps{grid-template-columns:repeat(3,1fr)}
+      .gallery-grid{grid-template-columns:repeat(2,1fr)}
+      .hero h2{font-size:44px}
+    }
+    @media (max-width: 768px){
+      .nav{flex-direction:column;align-items:flex-start}
+      .nav ul{gap:12px}
+      .brand img{width:54px;height:54px}
+      .brand-text h1{font-size:20px;white-space:normal}
+      .brand-text p{font-size:10px}
+      .hero-wrap{min-height:auto;padding:40px 0 80px}
+      .hero h2{font-size:34px}
+      .hero .tagline{font-size:16px}
+      .hero p{font-size:16px}
+      .hero-stats{grid-template-columns:1fr}
+      .about-points,.products-grid,.why-wrap,.apps,.gallery-grid{grid-template-columns:1fr}
+      .section{padding:60px 0}
+      .section-title{font-size:30px}
+      .cta-band h3{font-size:24px}
+      .float-btn{right:14px;font-size:13px;padding:12px 16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-wrap">
+      <div class="topbar-left">
+        <span>📞 +91 99792 57022</span>
+        <span>📧 umaindustries23@gmail.com</span>
+      </div>
+      <div class="topbar-right">
+        <span>📍 Pethapur, Gandhinagar, Gujarat</span>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="logo.jpg" alt="UMA INDUSTRIES Logo">
+        <div class="brand-text">
+          <h1>UMA INDUSTRIES</h1>
+          <p>YOUR PARTNER IN QUALITY CONSTRUCTION</p>
+        </div>
+      </div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-cta">Get Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-wrap">
+      <div>
+        <span class="hero-badge">Fly Ash Bricks • Paver Blocks • Precast Walls</span>
+        <h2>Strong Construction Materials for Reliable Projects</h2>
+        <div class="tagline">YOUR PARTNER IN QUALITY CONSTRUCTION</div>
+        <p>
+          UMA INDUSTRIES is a trusted manufacturer of premium quality Fly Ash Bricks,
+          Paver Blocks, and Precast Walls for residential, commercial, industrial,
+          farm, and infrastructure projects across Gujarat.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Get Free Quote</a>
+          <a href="tel:+919979257022" class="btn btn-outline">Call Now</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><h3>3+</h3><p>Core Product Categories</p></div>
+          <div class="stat"><h3>4</h3><p>Direct Contact Numbers</p></div>
+          <div class="stat"><h3>100%</h3><p>Quality Focused Supply</p></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="logo.jpg" alt="UMA INDUSTRIES Logo">
+        <h3>UMA INDUSTRIES</h3>
+        <small>YOUR PARTNER IN QUALITY CONSTRUCTION</small>
+        <ul>
+          <li>Premium Quality Fly Ash Bricks</li>
+          <li>Durable Paver Blocks for All Applications</li>
+          <li>Strong & Fast Installation Precast Walls</li>
+          <li>Competitive Pricing & Timely Delivery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About UMA INDUSTRIES</h2>
+      <p class="section-subtitle">Trusted manufacturer and supplier of quality construction materials designed for strength, durability, and long-term performance.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Built on Quality, Trusted by Construction Professionals</h3>
+          <p>UMA INDUSTRIES is engaged in the manufacturing and supply of premium quality Fly Ash Bricks, Paver Blocks, and Precast Walls. We serve builders, contractors, developers, industrial projects, and individual customers with a strong focus on quality, durability, and timely delivery.</p>
+          <p>With a commitment to reliable manufacturing standards and customer satisfaction, we provide cost-effective construction solutions that help create strong foundations and long-lasting structures.</p>
+        </div>
+        <div class="about-points">
+          <div class="point"><h4>Premium Quality</h4><p>Manufactured with strength, consistency, and durability in mind.</p></div>
+          <div class="point"><h4>Timely Delivery</h4><p>Reliable supply for residential, commercial, and industrial needs.</p></div>
+          <div class="point"><h4>Competitive Pricing</h4><p>Cost-effective construction material solutions for every project.</p></div>
+          <div class="point"><h4>Trusted Service</h4><p>Your dependable partner for quality construction material supply.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products" style="background:#f9fafb;">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <p class="section-subtitle">High-performance products built to meet modern construction standards.</p>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-top">
+            <h3>Fly Ash Bricks</h3>
+            <p>Eco-friendly, strong, and dimensionally accurate bricks for all types of construction work.</p>
+          </div>
+          <div class="product-body">
+            <ul>
+              <li>High compressive strength</li>
+              <li>Uniform size & smooth finish</li>
+              <li>Eco-friendly material composition</li>
+              <li>Reduced breakage and long durability</li>
+              <li>Ideal for residential & commercial use</li>
+            </ul>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-top">
+            <h3>Paver Blocks</h3>
+            <p>Durable and stylish paving solutions for outdoor flooring and heavy-use areas.</p>
+          </div>
+          <div class="product-body">
+            <ul>
+              <li>Suitable for parking, pathways, gardens</li>
+              <li>Heavy load bearing capacity</li>
+              <li>Weather resistant & low maintenance</li>
+              <li>Available for residential & industrial use</li>
+              <li>Strong finish with attractive appearance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-top">
+            <h3>Precast Walls</h3>
+            <p>Fast-installation boundary and security wall systems for plots, farms, and industrial sites.</p>
+          </div>
+          <div class="product-body">
+            <ul>
+              <li>Quick installation and time-saving</li>
+              <li>Strong, durable, and low maintenance</li>
+              <li>Ideal for boundary walls & compounds</li>
+              <li>Cost-effective compared to traditional walls</li>
+              <li>Perfect for plots, factories, and farms</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="section-subtitle">We focus on quality manufacturing, reliable service, and long-term client trust.</p>
+      <div class="why-wrap">
+        <div class="why-card"><h3>Quality Manufacturing</h3><p>Products made with a strong focus on durability, strength, and consistency.</p></div>
+        <div class="why-card"><h3>On-Time Supply</h3><p>Reliable delivery support to help your project stay on schedule.</p></div>
+        <div class="why-card"><h3>Customer First</h3><p>We work to provide practical, cost-effective, and trusted material solutions.</p></div>
+        <div class="why-card"><h3>Competitive Rates</h3><p>Affordable pricing without compromising product quality and service standards.</p></div>
+        <div class="why-card"><h3>Multiple Contact Support</h3><p>Easy and fast communication through multiple active business contact numbers.</p></div>
+        <div class="why-card"><h3>Construction Focused</h3><p>Specialized solutions for builders, developers, farms, plots, and industrial projects.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#f9fafb;">
+    <div class="container">
+      <h2 class="section-title">Applications We Serve</h2>
+      <p class="section-subtitle">Our products are suitable for a wide range of construction and infrastructure needs.</p>
+      <div class="apps">
+        <div class="app">Residential Construction</div>
+        <div class="app">Commercial Projects</div>
+        <div class="app">Industrial Premises</div>
+        <div class="app">Farm Boundary Walls</div>
+        <div class="app">Plots & Site Security</div>
+        <div class="app">Parking Areas</div>
+        <div class="app">Pathways & Gardens</div>
+        <div class="app">Warehouses & Factories</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Gallery / Work Showcase</h2>
+      <p class="section-subtitle">Add your real factory, product, stock yard, paver installation, and precast wall photos here.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item"><h4>Fly Ash Bricks Unit</h4><p>Add manufacturing unit photo</p></div>
+        <div class="gallery-item"><h4>Paver Block Designs</h4><p>Add product / pattern images</p></div>
+        <div class="gallery-item"><h4>Precast Wall Work</h4><p>Add installed wall project photos</p></div>
+        <div class="gallery-item"><h4>Stock Yard</h4><p>Add ready material stock images</p></div>
+        <div class="gallery-item"><h4>Machinery & Production</h4><p>Add machine / process photos</p></div>
+        <div class="gallery-item"><h4>Completed Projects</h4><p>Add site execution and supply images</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px;">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h3>Need a Quick Quote for Your Project?</h3>
+          <p>Contact UMA INDUSTRIES today for Fly Ash Bricks, Paver Blocks & Precast Walls.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="tel:+919979257022" class="btn btn-primary">Call +91 99792 57022</a>
+          <a href="https://wa.me/919979257022" target="_blank" class="btn btn-outline" style="border-color:#111827;color:#111827;">WhatsApp Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-subtitle">Get in touch for product inquiries, bulk orders, site requirements, and delivery support.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Business Information</h3>
+          <div class="contact-list">
+            <div class="contact-item"><strong>Address</strong>Nr. Sharda Campus, Unava Road, Fatepura Tran Rasta, Mahudi Highway Road, Pethapur, Gandhinagar – 382610, Gujarat, India</div>
+            <div class="contact-item"><strong>Mobile Numbers</strong>+91 99792 57022<br>+91 99248 73915<br>+91 81601 59698<br>+91 97232 56464</div>
+            <div class="contact-item"><strong>Email</strong><a href="mailto:umaindustries23@gmail.com" style="color:#111827;">umaindustries23@gmail.com</a></div>
+            <div class="contact-item"><strong>Products</strong>Fly Ash Bricks | Paver Blocks | Precast Walls</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Send Inquiry</h3>
+          <form onsubmit="sendToWhatsApp(event)">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="tel" id="phone" placeholder="Mobile Number" required>
+            <select id="product" required>
+              <option value="">Select Product</option>
+              <option>Fly Ash Bricks</option>
+              <option>Paver Blocks</option>
+              <option>Precast Walls</option>
+              <option>Multiple Products</option>
+            </select>
+            <textarea id="message" placeholder="Enter your requirement..." required></textarea>
+            <button type="submit" class="btn btn-primary" style="border:none;cursor:pointer;">Send via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps?q=UMA%20INDUSTRIES%20Pethapur%20Gandhinagar%20Gujarat%20382610&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="UMA Industries Location Map"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.jpg" alt="UMA INDUSTRIES Logo">
+          <div>
+            <h3>UMA INDUSTRIES</h3>
+            <p>YOUR PARTNER IN QUALITY CONSTRUCTION</p>
+            <p style="margin-top:10px;">Trusted manufacturer of Fly Ash Bricks, Paver Blocks, and Precast Walls in Gandhinagar, Gujarat.</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul>
+            <li>+91 99792 57022</li>
+            <li>+91 99248 73915</li>
+            <li>+91 81601 59698</li>
+            <li>+91 97232 56464</li>
+            <li>umaindustries23@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">© 2025 UMA INDUSTRIES. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <a class="float-btn whatsapp" href="https://wa.me/919979257022" target="_blank">WhatsApp</a>
+  <a class="float-btn call" href="tel:+919979257022">Call Now</a>
+
+  <script>
+    function sendToWhatsApp(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const product = document.getElementById('product').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const text =
+`Hello UMA INDUSTRIES,
+
+Name: ${name}
+Mobile: ${phone}
+Product Requirement: ${product}
+Message: ${message}`;
+      const url = "https://wa.me/919979257022?text=" + encodeURIComponent(text);
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
